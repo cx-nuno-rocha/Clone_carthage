@@ -1,0 +1,136 @@
+hadron-carthage (0.37) unstable; urgency=medium
+
+  * Release version 0.37
+
+ -- Sam Hartman <hartmans@debian.org>  Wed, 19 Mar 2025 15:52:47 -0600
+
+hadron-carthage (0.20) unstable; urgency=medium
+
+  * New version
+
+ -- Sam Hartman <hartmans@debian.org>  Thu, 04 May 2023 13:05:22 -0600
+
+hadron-carthage (0.14) unstable; urgency=medium
+
+  * correctly install carthage-resource-agent
+
+ -- Sam Hartman <hartmans@debian.org>  Fri, 18 Feb 2022 14:06:24 -0700
+
+hadron-carthage (0.13) unstable; urgency=medium
+
+  [ Sam Hartman ]
+  * Remove loop argument for python 3.10
+  * stamp_path should be a pathlib.Path
+  * Initial cut at SONic Network Config
+  * Automatically detect network config changes
+  * Export cross_object_dependency
+  * Include additional items in link hash
+  * Ansible: permit before and order on ansible_role_task
+  * Initial SonicNetworkInstallMixin
+  * modeling: recomputed injected dependencies
+  * Configure SONiC PortChannels
+  * SONiC VLAN Config
+  * Fix member_of
+  * Fix systemd templates
+  * Avoid error on unspecified breakout_mode
+  * Merge dns_servers from network into link
+  * InjectionFailed does not cause config.__getstate__ to fail
+  * Better Handling of Empty Plugins
+  * is_machine_running
+  * local_run_dir for ssh_agent socket
+  * file_locked context manager
+  * Also support fspath objects in file_locked
+  * Add include to config
+  * Fix up file_locked after testing
+  * OCF-compatible Resource Agent for Carthage
+  * carthage-runner: add --warn-dns
+  * Do not leak CoRoutine on AsyncRequired
+
+  [ Austin Jones ]
+  * Added await to vmware image creation
+
+  [ Sam Hartman ]
+  * CLOUD_INIT: use netplan
+  * Install carthage-resource-agent
+
+ -- Sam Hartman <hartmans@debian.org>  Mon, 14 Feb 2022 15:09:06 -0700
+
+hadron-carthage (0.12) unstable; urgency=medium
+
+  * Release a new version internally in Hadron to pick up debian mirror
+    config changes.
+
+ -- Sam Hartman <hartmans@debian.org>  Mon, 06 Dec 2021 13:30:12 -0700
+
+hadron-carthage (0.11) unstable; urgency=medium
+
+  * Expose additional exports
+  * Local ansible on non-running containers
+  * Ansible: vars can be deffered
+  * Support container_args in images and container images
+  * Remove some hadron specific config items; a few still remain
+  * Add origin support in ansible.run_play
+  * Add checkout_git_repo and git_checkout_task
+  * Don't return dependency info from customization tasks
+  * cloud_init: set vm hostname
+  * Add dns_name
+  * Fix injector_access inside class bodies
+  * Allow V4Config.gateway to be False (disabled)
+  * Add support for ansible filter_plugins
+  * Add debian.include_security
+
+ -- Sam Hartman <hartmans@debian.org>  Mon, 04 Oct 2021 10:00:01 -0600
+
+hadron-carthage (0.10) unstable; urgency=medium
+
+  * Significant updates to get a version that works with h-o from packages
+
+ -- Sam Hartman <hartmans@debian.org>  Tue, 14 Sep 2021 13:15:11 -0600
+
+hadron-carthage (0.9) unstable; urgency=medium
+
+  * Modeling branch merged to master
+
+ -- Sam Hartman <hartmans@debian.org>  Tue, 06 Jul 2021 11:23:04 -0600
+
+hadron-carthage (0.6) UNRELEASED; urgency=medium
+
+  * Support injector claiming and clean up management of injectors in kwargs
+  * Some significant API breakage.
+
+ -- Sam Hartman <hartmans@debian.org>  Mon, 18 May 2020 13:37:59 -0400
+	
+hadron-carthage (0.5) unstable; urgency=medium
+
+  * Mostly working vault bootstrap; including so carthage-vault-tool is
+    available in unstable.
+
+ -- Sam Hartman <hartmans@debian.org>  Mon, 18 May 2020 14:31:00 -0400
+
+hadron-carthage (0.5~1) unstable; urgency=medium
+
+  * Moving towards vault support
+
+ -- Sam Hartman <hartmans@debian.org>  Fri, 08 May 2020 09:51:48 -0400
+
+hadron-carthage (0.4.1) unstable-aces-proposed; urgency=medium
+
+  [ Klee Dienes ]
+  * Remove config_defaults
+  * Support datastores not at the root of the ds folder
+
+ -- Sam Hartman <hartmans@debian.org>  Wed, 19 Jun 2019 11:11:51 -0400
+
+hadron-carthage (0.4) unstable-aces-proposed; urgency=medium
+
+  * New release
+  * This should be close to stable for using from a package.
+
+ -- Sam Hartman <hartmans@debian.org>  Wed, 19 Jun 2019 11:10:04 -0400
+
+hadron-carthage (0.2) unstable-aces-proposed; urgency=medium
+
+  * Initial version
+  * Add support for modern hadron operations
+
+ -- Sam Hartman <hartmans@hartmans-ingest.cambridge.aces-aoe.com>  Tue, 10 Jul 2018 14:51:47 -0400

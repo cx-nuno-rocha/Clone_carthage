@@ -1,0 +1,8 @@
+mako
+sphinx
+sphinx-rtd-theme
+python-dateutil
+lmdb
+pyyaml
+sh ~= 1.14
+setuptools

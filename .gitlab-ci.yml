@@ -1,0 +1,3 @@
+include:
+  - project: hadron/hadron-ci
+    file: pipeline.yml
