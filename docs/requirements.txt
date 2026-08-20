@@ -4,5 +4,5 @@ sphinx-rtd-theme
 python-dateutil
 lmdb
 pyyaml
-sh ~= 1.14
+sh==2.2.4
 setuptools
